@@ -1,0 +1,25 @@
+Flight Unknown
+
+An aircraft photograph was recovered from an unidentified aviation archive.
+
+While its appearance suggests a familiar airline, our intelligence indicates that the aircraft once belonged to an entirely different operator.
+
+Your objective is to reconstruct its history using publicly available information.
+
+Identify the following:
+- Standard aircraft model, including its variant
+- Original airline operator
+- Original delivery year
+- Original aircraft registration
+- Manufacturer serial number (MSN)
+
+Flag format:
+FLAG{model_operator_year_registration_msn}
+
+For the model field, use the standard generic aircraft designation rather than a customer-specific code, and remove spaces between the manufacturer and model designation (for example, AirbusA320-200). Remove spaces from the airline name and convert it to lowercase. Use uppercase letters for the aircraft registration and model variant.
+
+Submit the URLs that support your answer along with the flag.
+
+Attachment: unknown.jpg
+Difficulty: Medium
+Points: 250
